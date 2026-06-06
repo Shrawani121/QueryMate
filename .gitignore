@@ -1,0 +1,22 @@
+# Secrets
+.env
+
+# Virtual Environment
+venv/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Logs
+logs/
+
+# Models
+models/
+
+# Notes
+Notes/
+Interview_Prep/
+
+# Node
+node_modules/

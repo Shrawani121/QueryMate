@@ -1,0 +1,323 @@
+Question,Intent,Answer
+What is the last date to submit the admission form?,Admissions & Fees,The last date to submit the admission form is July 15. Please submit it online before the deadline.
+How can I pay my college fees?,Admissions & Fees,You can pay your college fees online through the college payment portal using net banking or UPI.
+Are there any late fees if I miss the deadline?,Admissions & Fees,"Yes, a late fee of ?500 is applied if fees are submitted after the deadline."
+What documents are required for admission?,Admissions & Fees,"You need your mark sheets, identity proof, passport-size photos, and the application receipt."
+Can I pay fees in installments?,Admissions & Fees,"Yes, the college allows fees to be paid in two installments per semester."
+How do I apply for a scholarship?,Admissions & Fees,You can apply for scholarships via the scholarship portal on the college website before August 10.
+What is the fee structure for the first year?,Admissions & Fees,"The first-year fee structure is ?1,20,000, which includes tuition, lab, and library fees."
+Is there a hostel fee included in the tuition?,Admissions & Fees,"No, hostel fees are separate and need to be paid directly to the hostel office."
+Can I get a refund if I withdraw admission?,Admissions & Fees,"Yes, a partial refund is provided as per the college withdrawal policy."
+What modes of payment are accepted for fees?,Admissions & Fees,"You can pay via net banking, UPI, credit/debit cards, or demand draft."
+How do I get a receipt after paying fees?,Admissions & Fees,"Once payment is successful, a digital receipt will be generated, which you can download from the portal."
+Are there any late fee waivers?,Admissions & Fees,Late fee waivers are granted only in exceptional cases with proper justification.
+Can I check my fee payment status online?,Admissions & Fees,"Yes, log in to the college portal and check the 'Fee Status' section."
+When will the next semester fee be due?,Admissions & Fees,The next semester fee is due on January 10. You will receive a notification in advance.
+Can parents pay the fees on behalf of students?,Admissions & Fees,"Yes, parents can pay the fees using their bank accounts or UPI linked to the student ID."
+How do I correct mistakes in my fee receipt?,Admissions & Fees,Contact the finance office with the receipt details; they will issue a corrected receipt.
+Are there any concessions for sibling students?,Admissions & Fees,"Yes, a 10% concession is provided for siblings studying in the college."
+Can I pay fees via offline mode?,Admissions & Fees,"Yes, offline payment through demand draft or cash is accepted at the finance office."
+Is there a late admission fee?,Admissions & Fees,"Yes, late admissions incur a fee of ?1,000 along with regular tuition fees."
+How can I get my fee structure for all courses?,Admissions & Fees,The fee structure for all courses is available on the college website under 'Courses & Fees'.
+Are there any scholarship eligibility criteria?,Admissions & Fees,"Yes, scholarships are based on academic merit, financial need, or special categories."
+How do I apply for a fee waiver?,Admissions & Fees,Submit a written request to the finance office along with supporting documents.
+Is there an online portal for admission updates?,Admissions & Fees,"Yes, all admission-related updates are posted on the college admission portal."
+Can I defer my admission to next year?,Admissions & Fees,Admission deferral is allowed under special circumstances with prior approval.
+Are there any hidden charges apart from tuition fees?,Admissions & Fees,"No hidden charges. Only tuition, lab, library, and hostel fees apply."
+Can I get an installment plan for hostel fees?,Admissions & Fees,"Yes, the hostel office provides a two-part payment option for hostel fees."
+How do I apply for a management quota seat?,Admissions & Fees,Apply through the college management office and submit the required documents.
+What is the fee for international students?,Admissions & Fees,"International students pay an annual fee of $2,500, covering tuition and basic facilities."
+Is there a refund policy for scholarship students?,Admissions & Fees,Refund policy applies as per the scholarship guidelines and college rules.
+Can I pay fees after college timing?,Admissions & Fees,Online payments are available 24/7; offline payments must be during office hours.
+How can I get a fee receipt if I lost it?,Admissions & Fees,Request a duplicate receipt from the finance office with your student ID.
+Are there any concessions for meritorious students?,Admissions & Fees,"Yes, top performers may receive up to 50% tuition fee waiver."
+Can alumni help in fee payment?,Admissions & Fees,Alumni cannot pay fees on behalf of current students.
+How do I know if my scholarship is approved?,Admissions & Fees,You will receive an email notification from the scholarship office.
+Can I pay fees in foreign currency?,Admissions & Fees,Only international students can pay in foreign currency via bank transfer.
+Is there a separate admission fee?,Admissions & Fees,"Yes, a one-time admission fee of ?5,000 is charged during first enrollment."
+How to correct personal details in fee records?,Admissions & Fees,Contact the finance office with proof of correct details.
+Are there late payment penalties for hostel fees?,Admissions & Fees,"Yes, ?200 per day late fee is applied if hostel fees are delayed."
+Can I get a fee receipt by email?,Admissions & Fees,"Yes, all fee receipts are automatically emailed upon successful payment."
+How can I know about new scholarship notifications?,Admissions & Fees,Check the scholarship section on the college website regularly for updates.
+Who is the head of the Computer Science department?,Departments & Faculty,The head of the Computer Science department is Prof. [Name]. You can contact the department office for more details.
+What subjects does Prof. Sharma teach?,Departments & Faculty,Prof. Sharma teaches [List of Subjects]. You can check the faculty profile for exact details.
+How can I contact the faculty for doubts?,Departments & Faculty,You can contact faculty via their official email or during their office hours listed on the department notice board.
+What are the office hours of the Chemistry department?,Departments & Faculty,"The Chemistry department office is open from 9:00 AM to 5:00 PM, Monday to Friday."
+Who are the faculty members in the Mechanical Engineering department?,Departments & Faculty,The Mechanical Engineering department has the following faculty: [Names]. Check the portal for full profiles.
+How can I reach the Electronics department office?,Departments & Faculty,The Electronics department office is located in [Building/Room]. Visit during office hours for assistance.
+Does Prof. Verma supervise research projects?,Departments & Faculty,"Yes, Prof. Verma supervises research projects in [Research Area]. Contact the faculty to discuss your project idea."
+How many faculty members are there in the Physics department?,Departments & Faculty,The Physics department has [X] faculty members. Details are available on the department website.
+Who is the coordinator for undergraduate programs in IT?,Departments & Faculty,The coordinator for undergraduate IT programs is Prof. [Name]. You can contact them for curriculum-related queries.
+Can I meet Prof. Gupta for academic guidance?,Departments & Faculty,"Yes, you can meet Prof. Gupta during their scheduled office hours. Appointment is recommended via email."
+Which faculty member handles lab sessions for Biology?,Departments & Faculty,Lab sessions for Biology are handled by [Name]. Check the timetable for lab schedules.
+Are there any visiting professors this semester?,Departments & Faculty,"Yes, this semester, visiting professors include [Names]. Their schedules are posted on the department notice board."
+How do I find the email of a faculty member?,Departments & Faculty,Faculty emails are listed on the department website under “Faculty Contact Information.”
+Who is the dean of the College of Engineering?,Departments & Faculty,The dean of the College of Engineering is Prof. [Name]. Office hours and contact info are available on the portal.
+Can I get a list of faculty with their research areas?,Departments & Faculty,"Yes, the department website provides a list of faculty along with their research interests and publications."
+Who is responsible for final year project guidance in Computer Science?,Departments & Faculty,Final year project guidance is assigned to faculty members based on availability. Check with the department coordinator.
+How can I reach the Mathematics department?,Departments & Faculty,The Mathematics department is located in [Building/Room]. Office hours are 9:00 AM to 5:00 PM.
+Who is the program coordinator for postgraduate courses?,Departments & Faculty,The program coordinator for postgraduate courses is Prof. [Name]. Contact them for curriculum and academic queries.
+Does the faculty offer online consultation?,Departments & Faculty,Some faculty members provide online consultation. Check the department portal for their virtual office hours.
+How do I know which faculty teaches a particular subject?,Departments & Faculty,The faculty list for each subject is available on the course timetable on the department website.
+Who is the faculty in charge of the lab equipment?,Departments & Faculty,"Lab equipment is managed by [Name], the lab in-charge. Contact them for any lab-related queries."
+Can I request a faculty mentor?,Departments & Faculty,"Yes, students can request a faculty mentor through the department office or academic advisor portal."
+How many professors are there in the Civil Engineering department?,Departments & Faculty,The Civil Engineering department has [X] professors. Full details are available on the department page.
+Who is the head of the Humanities department?,Departments & Faculty,The head of the Humanities department is Prof. [Name]. You can visit their office during office hours.
+Are there any adjunct faculty in the college?,Departments & Faculty,"Yes, adjunct faculty members assist in teaching specialized courses. Their profiles are listed on the department website."
+How can I schedule a meeting with a faculty member?,Departments & Faculty,Meetings can be scheduled by emailing the faculty member or requesting an appointment through the department office.
+Who is the coordinator for internship programs in Electronics?,Departments & Faculty,The internship coordinator for Electronics is Prof. [Name]. Contact them for guidance on internship opportunities.
+Who handles student grievances in the department?,Departments & Faculty,Student grievances are handled by the department head or academic coordinator. Contact the office for procedure.
+Which faculty is responsible for curriculum development?,Departments & Faculty,"Curriculum development is managed by the department academic committee, led by [Faculty Name]."
+Does Prof. Rao teach both undergraduate and postgraduate courses?,Departments & Faculty,"Yes, Prof. Rao teaches selected courses at both undergraduate and postgraduate levels. Check the timetable for details."
+Can I get faculty guidance for research publications?,Departments & Faculty,"Yes, faculty members provide guidance for research publications. Contact the respective faculty based on your topic."
+Who is responsible for student counseling in the department?,Departments & Faculty,Student counseling is managed by the department counselor or faculty advisor. Contact the office for appointments.
+How many assistant professors are there in the IT department?,Departments & Faculty,The IT department has [X] assistant professors. Full details are on the department website.
+Who manages academic records for the department?,Departments & Faculty,Academic records are maintained by the department office. Contact the office staff for transcripts or certificates.
+Are there faculty available for weekend consultation?,Departments & Faculty,Some faculty members are available on weekends. Check with the department for scheduling.
+Who is the coordinator for student research projects?,Departments & Faculty,The coordinator for student research projects is Prof. [Name]. They assign faculty mentors and oversee progress.
+Can I get the list of visiting scholars this year?,Departments & Faculty,"Yes, the list of visiting scholars for this year is posted on the department website under “Events & Visitors.”"
+How do I find faculty publications?,Departments & Faculty,Faculty publications are available on the department portal and in the college library database.
+Who is responsible for lab safety in the Chemistry department?,Departments & Faculty,"Lab safety is overseen by [Name], the lab in-charge. Contact them for safety guidelines."
+Are faculty profiles updated online?,Departments & Faculty,"Yes, all faculty profiles including contact info, subjects taught, and research interests are updated online."
+How do I know who is taking my elective course?,Departments & Faculty,The faculty for elective courses is listed in the course timetable on the department portal.
+Who is the faculty advisor for the student council?,Departments & Faculty,The faculty advisor for the student council is Prof. [Name]. Contact them for guidance on student activities.
+Can I reach faculty by phone?,Departments & Faculty,Some faculty can be contacted via official phone numbers listed on the department website. Email is preferred.
+Who is the program coordinator for diploma courses?,Departments & Faculty,The program coordinator for diploma courses is Prof. [Name]. They oversee course structure and student queries.
+How many faculty members are research-active in the department?,Departments & Faculty,"Currently, [X] faculty members are actively engaged in research projects. Check their profiles for more info."
+Can I get a meeting with the dean of faculty?,Departments & Faculty,"Yes, you can request a meeting with the dean via email or through the department office."
+Where is the central library located?,Campus Facilities,The central library is located in [Building Name]. It is open from 8:00 AM to 8:00 PM on weekdays.
+Are the computer labs open on weekends?,Campus Facilities,Most computer labs are open on Saturdays from 9:00 AM to 5:00 PM. Labs remain closed on Sundays.
+How do I access campus Wi-Fi?,Campus Facilities,"To access campus Wi-Fi, connect to the network “Campus_WiFi” using your student credentials."
+Where can I find the cafeteria?,Campus Facilities,The main cafeteria is located near [Building Name]. It serves meals from 8:00 AM to 7:00 PM.
+Are there sports facilities on campus?,Campus Facilities,"Yes, the campus has a gym, cricket ground, football field, and indoor sports facilities."
+How can I book a sports facility?,Campus Facilities,Sports facilities can be booked online via the student portal or at the sports office.
+Where is the auditorium located?,Campus Facilities,"The auditorium is in [Building Name] and is used for events, seminars, and lectures."
+Is there a medical/health center on campus?,Campus Facilities,"Yes, the campus health center is located near [Building Name] and provides medical assistance to students and staff."
+Are there separate reading rooms in the library?,Campus Facilities,"Yes, the library has separate reading rooms for quiet study, group discussions, and research."
+Can I use printers and scanners in the library?,Campus Facilities,"Yes, printers and scanners are available in the library. Charges may apply for printing."
+How do I reserve a study room?,Campus Facilities,Study rooms can be reserved online via the library portal or at the library help desk.
+Is there a Wi-Fi zone in the hostels?,Campus Facilities,"Yes, all hostels are equipped with campus Wi-Fi. You can connect using your student credentials."
+Are there recreational areas on campus?,Campus Facilities,"Yes, the campus has lounges, gardens, and indoor recreation areas for students."
+How can I access lab equipment?,Campus Facilities,Lab equipment can be accessed during lab sessions or with prior permission from the lab in-charge.
+Where is the student activity center?,Campus Facilities,"The student activity center is in [Building Name] and hosts clubs, events, and student gatherings."
+Is there a cafeteria that serves breakfast?,Campus Facilities,"Yes, the cafeteria serves breakfast from 8:00 AM to 10:30 AM."
+Are there hostels near academic buildings?,Campus Facilities,"Yes, most hostels are within walking distance of the main academic buildings."
+Can I access online journals from campus?,Campus Facilities,"Yes, the library provides access to online journals and databases via campus network or VPN."
+Where can I park my vehicle on campus?,Campus Facilities,Vehicle parking is available near [Designated Areas]. Students must display parking permits.
+Are there drinking water facilities on campus?,Campus Facilities,"Yes, drinking water facilities are available in all academic buildings, hostels, and cafeteria areas."
+Is the campus accessible for differently-abled students?,Campus Facilities,"Yes, ramps, elevators, and accessible washrooms are available to support differently-abled students."
+How do I report maintenance issues in facilities?,Campus Facilities,Maintenance issues can be reported through the campus portal or by contacting the facilities management office.
+Are there study zones outside the library?,Campus Facilities,"Yes, there are open-air study zones and benches throughout the campus for quiet study."
+Where can I find campus maps?,Campus Facilities,"Campus maps are available at the administration office, on the student portal, and at key entrances."
+Is there a printing shop on campus?,Campus Facilities,"Yes, a printing and photocopying shop is located near [Building Name]."
+Are laboratories open after regular hours?,Campus Facilities,Some labs are open for extended hours with prior permission from the lab in-charge.
+Can I borrow laptops from campus?,Campus Facilities,"Yes, laptops may be borrowed from the IT resource center for academic purposes with student ID verification."
+Is there a bus stop on campus?,Campus Facilities,"Yes, the campus has a designated bus stop for city and college buses."
+Are there Wi-Fi-enabled common areas?,Campus Facilities,"Yes, Wi-Fi is available in common areas including cafeterias, lounges, and student centers."
+How can I access campus security services?,Campus Facilities,Campus security can be contacted via emergency numbers or by visiting the security office.
+Where is the language lab located?,Campus Facilities,The language lab is in [Building Name] and is open during working hours for students enrolled in language courses.
+Are there ATMs on campus?,Campus Facilities,"Yes, ATMs of major banks are available near [Building Name] for student use."
+Can I book the auditorium for an event?,Campus Facilities,"Yes, students can book the auditorium through the administration office with prior approval."
+Is there a campus shuttle service?,Campus Facilities,"Yes, a shuttle service operates between hostels, academic buildings, and nearby public transport points."
+Are there recycling facilities on campus?,Campus Facilities,"Yes, recycling bins are available across campus to support sustainable practices."
+How can I reserve lab slots for practice?,Campus Facilities,Lab slots can be reserved online via the department portal or by contacting the lab in-charge.
+Where is the IT support center located?,Campus Facilities,"The IT support center is in [Building Name] and assists with hardware, software, and network issues."
+Are there quiet zones for study in cafeterias?,Campus Facilities,"Yes, certain areas in the cafeteria are designated as quiet study zones."
+How do I access e-books from the library?,Campus Facilities,E-books can be accessed online through the library portal using your student login credentials.
+Are there emergency medical kits on campus?,Campus Facilities,"Yes, emergency medical kits are available in all hostels, labs, and main buildings."
+Can I use the gym without a membership?,Campus Facilities,Students can use the campus gym by registering with the sports office. Membership is included in student amenities.
+Are lab manuals available online?,Campus Facilities,"Yes, lab manuals for various courses are available on the department portal or library website."
+Where can I recharge my ID card for cafeteria use?,Campus Facilities,ID cards can be recharged at the cafeteria counter or online via the student portal.
+Is there a student lounge for group discussions?,Campus Facilities,"Yes, student lounges are available in [Building Name] for group study and discussions."
+How do I request facility upgrades or suggestions?,Campus Facilities,Suggestions can be submitted online via the facilities management portal or at the administration office.
+Are there campus Wi-Fi hotspots outside buildings?,Campus Facilities,"Yes, Wi-Fi hotspots are installed throughout open areas on campus for student access."
+Where is the printing and scanning facility in the library?,Campus Facilities,The printing and scanning facility is located on the first floor of the library.
+How do I apply for hostel accommodation?,Hostel & Transport,You can apply for hostel accommodation online via the student portal or by submitting a form at the hostel office.
+What are the hostel mess timings?,Hostel & Transport,"Hostel mess serves breakfast from 7:30 AM–9:30 AM, lunch from 12:30 PM–2:00 PM, and dinner from 7:00 PM–9:00 PM."
+Can I choose my hostel room?,Hostel & Transport,"Room allocation is based on availability and first-come-first-serve policy. You can request preferences, but they are not guaranteed."
+How do I pay hostel fees?,Hostel & Transport,Hostel fees can be paid online through the college payment portal using net banking or UPI.
+Are there separate hostels for boys and girls?,Hostel & Transport,"Yes, the campus has separate hostels for male and female students."
+Can I stay in the hostel during holidays?,Hostel & Transport,"Yes, students can stay in the hostel during holidays with prior permission from the hostel warden."
+How do I report maintenance issues in the hostel?,Hostel & Transport,Maintenance issues can be reported to the hostel office or through the online maintenance portal.
+Is Wi-Fi available in the hostels?,Hostel & Transport,"Yes, all hostels are equipped with campus Wi-Fi. Students can access it using their credentials."
+What is the process to leave the hostel temporarily?,Hostel & Transport,Students must inform the hostel warden and submit a leave request through the portal or offline form.
+Are visitors allowed in hostels?,Hostel & Transport,Visitors are allowed only during specified visiting hours. Permission from the warden is required.
+How do I book a seat in the hostel mess?,Hostel & Transport,Mess seats are automatically allocated based on hostel occupancy. You can also check and update preferences online.
+Is there a laundry facility in hostels?,Hostel & Transport,"Yes, hostels have laundry facilities. Students can avail them at designated times."
+Can I upgrade my hostel room?,Hostel & Transport,Upgrades are possible based on availability. Contact the hostel office for details and fees.
+Are cooking facilities allowed in the hostel rooms?,Hostel & Transport,"No, cooking is not allowed in hostel rooms for safety reasons. Use the mess or common kitchen areas if available."
+How do I contact the hostel warden?,Hostel & Transport,"You can contact the hostel warden via email, phone, or by visiting the hostel office during working hours."
+Are there hostel curfew timings?,Hostel & Transport,"Yes, students must return to the hostel before [Curfew Time], usually 10:00 PM on weekdays and 11:00 PM on weekends."
+Is there a hostel committee for student issues?,Hostel & Transport,"Yes, each hostel has a committee to address student issues. Contact the warden for details."
+How do I report a lost item in the hostel?,Hostel & Transport,Report lost items immediately to the hostel office or security office. Keep a record for reference.
+Are there common rooms in hostels?,Hostel & Transport,"Yes, hostels have common rooms for recreational activities and student gatherings."
+How do I apply for hostel leave during exams?,Hostel & Transport,Submit a leave request to the warden through the portal specifying dates and reason.
+Is hostel accommodation compulsory?,Hostel & Transport,"No, hostel accommodation is optional. Students can arrange private accommodation if preferred."
+Are there medical facilities in hostels?,Hostel & Transport,"Yes, basic medical facilities and first aid are available in all hostels. For serious cases, the campus health center can be contacted."
+How can I request a roommate change?,Hostel & Transport,Roommate changes can be requested through the hostel office. Approval depends on availability and policy.
+Are transport facilities available from campus to the city?,Hostel & Transport,"Yes, the campus provides bus services to major city points. Timings and routes are available on the transport portal."
+Can I book campus buses online?,Hostel & Transport,"Yes, students can book campus buses online through the student portal."
+What are the bus timings for morning and evening shifts?,Hostel & Transport,Morning buses start at 7:00 AM and evening buses depart from campus at 5:30 PM. Timings may vary; check the portal.
+Are there separate buses for boys and girls?,Hostel & Transport,"Yes, some bus services are designated separately for male and female students for safety."
+How do I report a problem with campus transport?,Hostel & Transport,Report any transport issues to the transport office via email or complaint form on the portal.
+Can I use personal vehicles on campus?,Hostel & Transport,Students can use personal vehicles with valid permits issued by the campus security office.
+Is parking available for students?,Hostel & Transport,"Yes, parking is available near hostels and academic buildings. A valid permit is required."
+Are night buses available for hostel students?,Hostel & Transport,"Yes, limited night bus services operate on certain days. Check the transport schedule online."
+How do I apply for a transport pass?,Hostel & Transport,Transport passes can be applied online via the student portal. Approvals are given after verification.
+Are transport fees included in tuition?,Hostel & Transport,Transport fees are separate from tuition and must be paid through the transport portal.
+Can I request a temporary bus route?,Hostel & Transport,Temporary bus route requests can be submitted to the transport office. Approval depends on demand.
+Are buses air-conditioned?,Hostel & Transport,"Some buses are air-conditioned, while others are regular. Check the transport portal for details."
+How do I track campus buses in real-time?,Hostel & Transport,Real-time tracking is available via the campus transport app or website.
+Are there buses on weekends?,Hostel & Transport,Limited weekend bus services are available. Check the portal for the schedule.
+Can I change my hostel during the semester?,Hostel & Transport,"Yes, hostel changes are allowed with valid reasons and approval from the warden."
+Is security provided in hostels and buses?,Hostel & Transport,"Yes, 24/7 security is available in hostels and on campus buses. Contact security for assistance."
+Are there separate hostel wings for seniors and juniors?,Hostel & Transport,"Yes, hostels are divided into wings/floors for seniors and juniors."
+How do I extend hostel stay after semester ends?,Hostel & Transport,Submit an extension request to the hostel office with valid reasons. Approval depends on availability.
+Are hostel rooms furnished?,Hostel & Transport,"Yes, hostel rooms are furnished with basic amenities like bed, table, chair, and fan."
+How do I get a bus route map?,Hostel & Transport,Bus route maps are available on the transport portal or at the transport office.
+Are there emergency helplines in hostels?,Hostel & Transport,"Yes, emergency helplines are available in all hostels for medical or security issues."
+Can I bring guests to the hostel?,Hostel & Transport,Guest entry is allowed during visiting hours with prior approval from the warden.
+How are hostel complaints addressed?,Hostel & Transport,Complaints are addressed by the hostel committee or warden. Submit issues online or offline.
+Are laundry and housekeeping services included in hostel fees?,Hostel & Transport,Basic housekeeping is included. Laundry services may be charged separately.
+When is the annual cultural fest held?,Events & Clubs,The annual cultural fest is usually held in [Month]. Exact dates are announced on the college website and notice boards.
+How can I join the robotics club?,Events & Clubs,You can join the robotics club by registering through the student portal or visiting the club office during working hours.
+Are there any online workshops this month?,Events & Clubs,"Yes, online workshops are listed on the events calendar on the college website. Check for registration details."
+How do I participate in a technical festival?,Events & Clubs,Participation details for technical festivals are announced via email and the student portal. Registration is usually required.
+Is there a photography club?,Events & Clubs,"Yes, the photography club welcomes members. You can register online or visit the club room."
+Can I organize a student event?,Events & Clubs,"Yes, students can organize events by submitting a proposal to the student activities office for approval."
+Are there music and dance clubs?,Events & Clubs,"Yes, the college has both music and dance clubs. You can join by filling out the membership form."
+How do I know about upcoming college events?,Events & Clubs,"Upcoming events are posted on the college website, notice boards, and official social media channels."
+Is there a debate or public speaking club?,Events & Clubs,"Yes, the debate and public speaking club is active. Membership can be obtained by registering with the club coordinator."
+How can I volunteer for events?,Events & Clubs,You can volunteer by contacting the student activities office or registering through the event portal.
+Are sports events organized regularly?,Events & Clubs,"Yes, sports events are held throughout the academic year. Check the sports calendar for dates and registration."
+Can I start a new club?,Events & Clubs,"Yes, you can start a new club by submitting a proposal and getting approval from the student activities office."
+How do I join the coding club?,Events & Clubs,Join the coding club by registering online through the student portal or contacting the club coordinator.
+Are cultural events open to all students?,Events & Clubs,"Yes, most cultural events are open to all students. Some may require prior registration."
+How can I get updates about club meetings?,Events & Clubs,"Club meetings are announced via emails, WhatsApp groups, and student portals. Stay connected for updates."
+Are there competitions for arts and crafts?,Events & Clubs,"Yes, arts and crafts competitions are held periodically. Details are announced on notice boards and online."
+Is there a photography competition this semester?,Events & Clubs,"Yes, the photography club organizes competitions. Check the events calendar for registration."
+Can alumni participate in college events?,Events & Clubs,Alumni can participate in certain events with prior permission. Check the event details for eligibility.
+Are there online quizzes or contests?,Events & Clubs,"Yes, online quizzes and contests are held regularly. Notifications are sent via email and portal."
+How do I register for a workshop?,Events & Clubs,Workshops can be registered through the student portal or by contacting the club/event coordinator.
+Are there inter-college events?,Events & Clubs,"Yes, inter-college events are organized in cultural, technical, and sports categories. Registration is through the event portal."
+Can I represent the college in a competition?,Events & Clubs,"Yes, students can represent the college after selection through trials or registration. Contact the respective club or coordinator."
+How often do clubs meet?,Events & Clubs,Club meetings are usually held weekly or bi-weekly. The schedule is shared by the club coordinators.
+Are there any literary clubs?,Events & Clubs,"Yes, the college has literary clubs for writing, reading, and debating. Membership is open to all students."
+How can I contact the club coordinator?,Events & Clubs,Club coordinators can be contacted via email or student portal. Contact details are listed on the club page.
+Are there annual awards for student clubs?,Events & Clubs,"Yes, the college recognizes outstanding clubs and students annually. Awards are announced during the annual day."
+Can I participate in music competitions?,Events & Clubs,"Yes, music competitions are open to all students. Registration is done through the music club."
+Are there technical workshops organized by the college?,Events & Clubs,"Yes, technical workshops are organized regularly. Registration details are shared on the student portal."
+Can I join more than one club?,Events & Clubs,"Yes, students can join multiple clubs depending on their interest and schedule."
+Are club activities part of the curriculum?,Events & Clubs,Club activities are usually extracurricular but may count towards participation certificates or co-curricular credits.
+How do I get a certificate for participating in an event?,Events & Clubs,Certificates are issued by the student activities office after successful participation. Check your email or portal for updates.
+Are there online events during holidays?,Events & Clubs,"Yes, online events are organized during holidays. Notifications are shared via email and student portal."
+How can I propose a new event idea?,Events & Clubs,Submit your event proposal to the student activities office for review and approval.
+Are there photography workshops?,Events & Clubs,"Yes, the photography club organizes workshops. Check the club notice board or portal for dates."
+How do I join the drama or theatre club?,Events & Clubs,Join the drama/theatre club by registering online or contacting the club coordinator.
+Are there coding competitions for students?,Events & Clubs,"Yes, coding competitions are held periodically. Registration details are shared by the coding club."
+Can I participate in sports tournaments?,Events & Clubs,"Yes, students can participate in sports tournaments by registering with the sports office."
+Are there cultural exchange events?,Events & Clubs,"Yes, cultural exchange events are held with other colleges or student groups. Check the event calendar."
+Can I suggest improvements for club activities?,Events & Clubs,"Yes, suggestions can be submitted to the student activities office or club coordinator."
+Are workshops free for students?,Events & Clubs,"Most workshops are free, while some may have a nominal fee. Details are shared during registration."
+How do I know which clubs are active this semester?,Events & Clubs,Active clubs and their schedules are listed on the student portal and notice boards.
+Can I get mentorship through a club?,Events & Clubs,"Yes, clubs provide mentorship in their respective areas. Contact the club coordinator for guidance."
+Are there online competitions for students abroad?,Events & Clubs,"Yes, some clubs organize online competitions for students internationally. Check the portal for details."
+How are club leaders selected?,Events & Clubs,Club leaders are selected through elections or faculty nomination depending on the club policy.
+Are there photography exhibitions on campus?,Events & Clubs,"Yes, the photography club organizes exhibitions. Dates are announced on the portal and notice boards."
+How do I volunteer for inter-college events?,Events & Clubs,Volunteer registration is done through the student activities office or event portal.
+Are there coding or hackathon events?,Events & Clubs,"Yes, coding hackathons are organized by the college or clubs. Check the technical events calendar."
+What is the college phone number?,General Enquiries,The college phone number is [Phone Number]. You can call during office hours from 9:00 AM to 5:00 PM.
+When is the college closed for holidays?,General Enquiries,The college is closed on national holidays and as per the academic calendar. Check the student portal for the holiday list.
+What are the library timings?,General Enquiries,The library is open from 8:00 AM to 8:00 PM on weekdays and 9:00 AM to 5:00 PM on weekends.
+Where is the administration office located?,General Enquiries,"The administration office is located in [Building Name], near the main entrance."
+How do I contact the college via email?,General Enquiries,You can email the college at [Email Address]. Specify your query for faster response.
+What are the office hours of the college?,General Enquiries,"College office hours are from 9:00 AM to 5:00 PM, Monday to Friday."
+How do I get the college calendar?,General Enquiries,The college calendar is available on the student portal and notice boards.
+Where can I find the academic rules and regulations?,General Enquiries,Academic rules and regulations are available on the college website under “Academics.”
+How can I report an issue on campus?,General Enquiries,"Issues can be reported via the student portal, or by contacting the administration or security office."
+What is the address of the college?,General Enquiries,The college is located at [Full Address].
+How can I get directions to the college?,General Enquiries,Directions are available on Google Maps or the college website under “Contact Us.”
+Is there a campus helpdesk?,General Enquiries,"Yes, a campus helpdesk is available at the administration office and online via the student portal."
+How do I get a student ID card?,General Enquiries,Student ID cards are issued at the administration office after enrollment.
+What documents are required for enrollment?,General Enquiries,"Required documents include admission form, ID proof, passport photos, and academic transcripts."
+Where can I find announcements and notices?,General Enquiries,"Announcements and notices are posted on notice boards, the student portal, and official social media."
+How do I get a duplicate certificate?,General Enquiries,Submit a request to the administration office with the required fee and documents.
+Who should I contact for fee-related queries?,General Enquiries,Contact the finance office at [Phone/Email] for any fee-related queries.
+Are there any emergency contact numbers?,General Enquiries,"Yes, emergency contacts include campus security, health center, and administration numbers."
+How can I get transcripts?,General Enquiries,Transcripts can be requested online or at the administration office. Processing may take a few days.
+Is there a lost and found office?,General Enquiries,"Yes, the lost and found office is located at the security office near the main gate."
+How do I check college announcements online?,General Enquiries,"Check announcements on the student portal, official website, or via email notifications."
+Where can I submit forms and applications?,General Enquiries,Forms and applications can be submitted at the administration office or online through the student portal.
+How can I know about academic deadlines?,General Enquiries,Academic deadlines are listed on the student portal and notice boards for each semester.
+Who is the principal of the college?,General Enquiries,The principal of the college is Prof. [Name]. Office hours and contact info are on the college website.
+How do I get a college ID card renewed?,General Enquiries,Visit the administration office with your old ID card and necessary documents for renewal.
+Are there any online portals for student services?,General Enquiries,"Yes, the college provides a student portal for registration, notices, fees, and other services."
+How can I know about scholarship schemes?,General Enquiries,Scholarship details are available on the finance office portal and notice boards.
+Where is the student grievance cell?,General Enquiries,The student grievance cell is located in [Building Name]. Complaints can be submitted online or offline.
+How can I contact the college library?,General Enquiries,Contact the library via email at [Email Address] or visit during library hours.
+Is there a suggestion box on campus?,General Enquiries,"Yes, suggestion boxes are placed at key locations and submissions are reviewed by administration."
+How do I know about exam results?,General Enquiries,Exam results are posted on the student portal and official notice boards.
+Are there any student counseling services?,General Enquiries,"Yes, student counseling services are available. Appointments can be scheduled via the student portal."
+How do I report a campus safety issue?,General Enquiries,Contact campus security immediately via emergency numbers or at the security office.
+What is the college website?,General Enquiries,The college website is [Website URL]. It contains all academic and administrative information.
+How can I get a visitor pass?,General Enquiries,Visitor passes can be requested at the security office with valid ID.
+Are college forms available online?,General Enquiries,"Yes, most forms are downloadable or submittable through the student portal."
+How do I contact the placement office?,General Enquiries,The placement office can be contacted via email at [Email Address] or in person at [Building Name].
+How can I check my attendance?,General Enquiries,Attendance records can be checked on the student portal under “Attendance.”
+Where can I find the faculty list?,General Enquiries,The faculty list is available on the department website and student portal.
+How do I know the college timings?,General Enquiries,College timings are from 9:00 AM to 5:00 PM. Specific class timings are on the timetable.
+Is there a student helpdesk online?,General Enquiries,"Yes, the student portal has a helpdesk for queries and support requests."
+How can I get my exam hall ticket?,General Enquiries,Hall tickets can be downloaded from the student portal before exams.
+Where is the admin office located?,General Enquiries,"The administration office is located in [Building Name], near the main entrance."
+How do I know about campus notices?,General Enquiries,"Notices are posted on the portal, notice boards, and through email notifications."
+Who can I contact for campus-related queries?,General Enquiries,Contact the administration office at [Phone/Email] for any campus-related queries.
+Are there any FAQs available for students?,General Enquiries,"Yes, FAQs are available on the college website and student portal for common queries."
+How can I submit feedback about college services?,General Enquiries,Feedback can be submitted via the online feedback form on the student portal or at the administration office.
+How do I register for campus placements?,Placement & Internship,Students can register for campus placements through the placement portal using their student credentials.
+When does the placement season start?,Placement & Internship,Placement season typically starts in [Month]. Exact dates are announced on the placement portal and notice boards.
+Who can I contact for internship opportunities?,Placement & Internship,Contact the placement office via email at [Email Address] or visit the office in [Building Name].
+Are internships mandatory for my course?,Placement & Internship,"Yes, internships are mandatory for [Course Name] as part of the curriculum."
+How can I apply for summer internships?,Placement & Internship,Summer internships can be applied for through the placement portal or by directly contacting companies listed by the placement office.
+Are there pre-placement talks (PPTs)?,Placement & Internship,"Yes, PPTs are organized by companies before placements. Notifications are sent via email and student portal."
+How do I prepare for placement interviews?,Placement & Internship,"Placement preparation resources, mock interviews, and training sessions are provided by the placement office."
+Can alumni help with internships?,Placement & Internship,"Yes, alumni can provide mentorship and internship opportunities. Contact the placement office for connections."
+How do I update my resume for placements?,Placement & Internship,Resume updates can be submitted through the placement portal or reviewed at the placement office.
+Are placement drives only on campus?,Placement & Internship,"No, some drives are online. Notifications are shared on the placement portal and via email."
+How do I get information about companies visiting campus?,Placement & Internship,Company visit schedules are posted on the placement portal and notice boards.
+What is the eligibility criteria for placements?,Placement & Internship,Eligibility criteria vary by company and role. Check the placement portal for specific requirements.
+Can I apply for internships outside campus?,Placement & Internship,"Yes, students can apply externally. Ensure it aligns with academic credit requirements."
+How are internship certificates issued?,Placement & Internship,Internship certificates are issued by the company and verified by the placement office.
+Is there training for aptitude tests?,Placement & Internship,"Yes, the placement office conducts aptitude test training and provides practice material."
+How do I schedule a mock interview?,Placement & Internship,Mock interviews can be scheduled through the placement office or online portal.
+Are there any placement workshops?,Placement & Internship,"Yes, workshops on resume writing, interview skills, and industry trends are conducted regularly."
+How can I apply for international internships?,Placement & Internship,International internship opportunities are shared via the placement portal. Apply through the process specified.
+What documents are needed for placements?,Placement & Internship,"Common documents include resume, ID card, academic transcripts, and certificates. Specific requirements may vary by company."
+Are placement offers guaranteed?,Placement & Internship,"No, placement depends on eligibility, performance in tests/interviews, and company requirements."
+Can I withdraw from a placement drive?,Placement & Internship,"Yes, you can withdraw by notifying the placement office before the company process begins."
+How do I report issues during placements?,Placement & Internship,Report any issues to the placement office via email or in person.
+Are internships paid?,Placement & Internship,Some internships are paid while others may be unpaid. Details are shared during the application process.
+How do I get a letter of recommendation for placements?,Placement & Internship,Recommendation letters can be requested from faculty or the placement office after verifying your achievements.
+What is the dress code for placement interviews?,Placement & Internship,Professional attire is required for placement interviews unless otherwise specified by the company.
+How many companies visit each year?,Placement & Internship,The number varies each year. Check the placement portal for current year’s schedule.
+Are there group discussions in placements?,Placement & Internship,"Yes, group discussions are part of the selection process for some companies."
+Can I apply for multiple roles in the same company?,Placement & Internship,"Yes, if allowed by the company’s placement guidelines. Confirm details on the placement portal."
+How is the placement process structured?,Placement & Internship,"The process usually includes registration, pre-placement talks, aptitude tests, group discussions, and interviews."
+Are there industry internships for final-year students?,Placement & Internship,"Yes, final-year students can apply for internships offered through the placement office and external companies."
+How do I get updates about placement drives?,Placement & Internship,"Updates are sent via email, placement portal notifications, and notice boards."
+Can I apply for startups through the placement cell?,Placement & Internship,"Yes, startups collaborating with the placement cell post opportunities through the portal."
+How do I prepare for technical interviews?,Placement & Internship,"The placement office provides resources, practice problems, and mentorship for technical interview preparation."
+Are soft skill sessions available?,Placement & Internship,"Yes, soft skill sessions on communication, teamwork, and professionalism are conducted regularly."
+How do I register for an online placement test?,Placement & Internship,Online placement tests can be registered through the placement portal with your student credentials.
+Can I refer a friend for placement opportunities?,Placement & Internship,Referral policies depend on the company. Check the placement portal for details.
+Is there career counseling available?,Placement & Internship,"Yes, the placement office provides career counseling and guidance for job selection and internships."
+How do I check my placement status?,Placement & Internship,Placement status can be checked on the placement portal under “My Applications.”
+Can I get placement assistance after graduation?,Placement & Internship,Some assistance may be available for alumni. Contact the placement office for guidance.
+Are there resume review sessions?,Placement & Internship,"Yes, the placement office conducts resume review sessions to improve your profile."
+How do I know if I am shortlisted for an interview?,Placement & Internship,Shortlisted students are notified via email and the placement portal.
+Are there mock aptitude tests?,Placement & Internship,"Yes, mock aptitude tests are organized by the placement office before actual company tests."
+How do I apply for summer training programs?,Placement & Internship,Apply through the placement portal or directly via companies offering summer training.
+Are placement statistics available?,Placement & Internship,"Yes, placement statistics are published annually on the placement portal and college website."
+Can I negotiate my internship stipend?,Placement & Internship,Internship stipend negotiations depend on company policies. Contact the company HR directly.
+How do I know about eligibility for international placements?,Placement & Internship,"Eligibility is listed on the placement portal and may include academic performance, skills, and documentation."
+Are there workshops for resume building?,Placement & Internship,"Yes, resume building workshops are conducted periodically by the placement office."
+How do I report a technical issue on the placement portal?,Placement & Internship,Report technical issues via the helpdesk email or contact the placement office directly.
